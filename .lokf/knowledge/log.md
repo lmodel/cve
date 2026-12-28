@@ -1,5 +1,11 @@
 # Change Log
 
+## 2026-12-28
+
+* **Changed**: `knowledge-sync.yaml`'s header comment now says the workflow runs each day, not each week.
+* **Changed**: `knowledge-librarian.yaml`'s header comment now says the cron fires daily and a per-repository weekday gate decides whether a scheduled run goes ahead, not a fixed Monday schedule.
+* **Changed**: SECURITY.md now names two release assets, the adapt copy and the bundle zip; it no longer names a Copilot skill zip.
+
 ## 2026-11-15
 
 * **Changed**: sources and text follow the move of `.github/release` to `.release`.

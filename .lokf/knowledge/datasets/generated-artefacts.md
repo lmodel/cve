@@ -27,6 +27,9 @@ generated:
   by: process:ktl-librarian
   at: "2026-11-03T22:18:39Z"
 status: draft
+verified:
+  - by: process:ktl-librarian
+    at: "2026-12-28T14:24:50Z"
 ---
 
 # Generated artefacts
