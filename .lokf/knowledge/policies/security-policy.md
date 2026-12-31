@@ -12,7 +12,7 @@ sources:
     resource: SECURITY.md
 generated:
   by: process:ktl-librarian
-  at: "2026-11-03T22:18:39Z"
+  at: "2026-12-28T14:24:50Z"
 status: draft
 ---
 
@@ -20,7 +20,7 @@ status: draft
 
 Report a vulnerability through GitHub's private vulnerability reporting. Only the latest release receives fixes.[^security.md]
 
-The release carries the adapt copy, the bundle as a zip and a Copilot skill zip, each with a checksum and a build-provenance attestation.[^security.md]
+The release carries two assets, the schema's adapt copy and the knowledge bundle as a zip, each with a checksum and a build-provenance attestation.[^security.md]
 
 A CVE record is untrusted text from many publishers, and this repository treats it as data. Tests validate records, and nothing executes them.[^security.md]
 
